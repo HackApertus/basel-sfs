@@ -1,4 +1,4 @@
-# Hack Apertus Basel — Challenge Partner: Artificialy
+# Hack Apertus Basel — Challenge Partner: SFS
 
 `team name`
 
@@ -11,7 +11,8 @@ The submission must comply with the [HackApertus T&C](https://hackapertus.ch/ter
 
 ## 🎯 The Challenge
 
-To Pay, or Not to Pay, that is the question
+SFS Product Knowledge Assistant -
+Trusted answers from technical product documentation
 
 ## 🔧 Resources & Tools
 
