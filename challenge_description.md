@@ -31,7 +31,7 @@ Demonstrate an end-to-end assistant that answers representative product question
 ## Datasets (type, format, access)
 
 PDF, Word, Excel and PowerPoint documents plus video transcripts: 819 files, 1.05 GB (zip), download: https://we.tl/t-kNrVE1Boqb4Vxx0g (valid until 10 Dec 2026). Personal and commercial data are blacked out; see DISCLAIMER_READ_FIRST.txt in the zip. 
-Participants will receive question-and-answer datasets for development and testing. SFS will bring a separate validation question-and-answer dataset that will not be shared with participants before the event.
+Participants receive question-and-answer datasets for development and testing in this repository: `practice_set/SFS_training_set_10.xlsx` and `practice_set/SFS_test_set_5.xlsx` (golden answers and sources included). SFS will bring a separate validation question-and-answer dataset that will not be shared with participants before the event.
 
 ## Available APIs & Services
 
