@@ -33,6 +33,12 @@ Download: **https://we.tl/t-kNrVE1Boqb4Vxx0g** (zip, 1.05 GB, 819 files; link va
 - Read `DISCLAIMER_READ_FIRST.txt` in the zip before use: Hack Apertus use only, no other use without written approval of SFS Group Schweiz AG.
 - **Do not commit the documents, extracted text or embeddings to your repository.** Link to this download instead.
 
+### Practice set (training & validation)
+
+`practice_set/SFS_practice_set_15.xlsx` (same content as `.jsonl`): 15 real questions in DE, EN, FR and IT with golden answers, must-have facts, must-not-say facts and the source document + page. It includes "not in the documents" cases. Use it to build and validate your assistant.
+
+The final assessment uses a separate SFS question set that is not shared. At the end of the hackathon you receive the final questions without answers, run them through your assistant and hand the answers (with sources) back to the SFS mentor for scoring.
+
 ## The structure
 
 Keep the files and directories as shown below — don't rename or move them.
