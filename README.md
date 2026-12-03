@@ -24,6 +24,15 @@ Check our resources & tools page for detailed information:
 | Apertus v1.5 8B  | [huggingface.co/swiss-ai/Apertus-v1.5-8B](https://huggingface.co/swiss-ai/Apertus-v1.5-8B)  |
 | Apertus v1.5 70B | [huggingface.co/swiss-ai/Apertus-v1.5-70B](https://huggingface.co/swiss-ai/Apertus-v1.5-70B) |
 
+## 📂 SFS Dataset
+
+Download: **https://we.tl/t-kNrVE1Boqb4Vxx0g** (zip, 1.05 GB, 819 files; link valid until 10 Dec 2026)
+
+- PDF, Word, Excel and PowerPoint documents in their original format; training videos are provided as transcripts (.txt/.srt).
+- Personal and commercial data are blacked out in the documents.
+- Read `DISCLAIMER_READ_FIRST.txt` in the zip before use: Hack Apertus use only, no other use without written approval of SFS Group Schweiz AG.
+- **Do not commit the documents, extracted text or embeddings to your repository.** Link to this download instead.
+
 ## The structure
 
 Keep the files and directories as shown below — don't rename or move them.
